@@ -244,6 +244,7 @@ Useful software or links that help with certain problems
 - [Golden hour calculator (Pocket Colorist)](https://colorist.legen.uk/tools/golden-hour) - Free golden hour, blue hour, sunrise and sunset times for any city and date, with a chart of the sun's height. Runs in the browser; no location permission, no signup.
 - [Grade Lab (Pocket Colorist)](https://colorist.legen.uk/lab) - Free browser tool to try 54 color grades, grouped by scene and style, on your own photo with a 0–150% strength dial. The page can't connect to any server, so the photo never leaves your device.
 - [ImageOptim](https://imageoptim.com) - Removes bloated metadata. Saves disk space & bandwidth by compressing images without losing quality.
+- [LensMath Speed Booster Calculator](https://speedboostercalculator.com/) - Free browser tool for speed booster / focal reducer math: crop factor, full-frame-equivalent focal length and aperture for APS-C, Micro Four Thirds and Super 35. No sign-up.
 - [Linktree](https://linktr.ee) - Connect audiences to all your content with one link.
 - [Listing Photo Resizer](https://www.october-ai.com/tools/listing-photo-resizer) - Free browser tool that resizes a batch of photos to the sizes Airbnb, Zillow, the MLS and other listing sites ask for; nothing is uploaded and no signup.
 - [Louppe](https://louppe.eu/) - Free, open-source Mac app for culling photos and video from folders and memory cards, checking focus at 100%, and copying the selected originals.
